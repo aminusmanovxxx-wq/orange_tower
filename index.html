@@ -1,0 +1,264 @@
+<!DOCTYPE html>
+<html lang="ru"><head><meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Апельсиновая башня — скачать APK</title>
+<meta name="description" content="Аркада в одно касание: стройте башню от солнечного дня до космоса. Без рекламы.">
+<style>
+:root{--bg:#fff;--bg2:#FFF4E8;--ink:#3A2410;--mut:#8F7358;--ac:#F57C00;--ac2:#C25F00;--soft:#FFE9D2;--line:#FFD9B3;--card:#fff;--ph:#3A2410;box-sizing:border-box;color-scheme:light}
+*{box-sizing:border-box}html{scroll-behavior:smooth}
+body{margin:0;background:var(--bg);color:var(--ink);font:500 16px/1.55 -apple-system,"Segoe UI",Roboto,Arial,sans-serif;overflow-x:hidden;transition:background .6s,color .6s;padding-top:env(safe-area-inset-top,0px);padding-bottom:env(safe-area-inset-bottom,0px)}
+#fx{position:fixed;inset:0;width:100%;height:100%;pointer-events:none;z-index:0}
+header,main,footer{position:relative;z-index:1}
+.w{max-width:1080px;margin:0 auto;padding:0 20px}
+nav{display:flex;align-items:center;justify-content:space-between;padding:18px 0}
+.lg{display:flex;align-items:center;gap:10px;font-weight:900;font-size:18px;color:var(--ac)}
+.mk{width:34px;display:grid;gap:3px;justify-items:center}.mk i{display:block;height:8px;border-radius:3px;background:var(--ac);box-shadow:0 2px 0 var(--ac2)}
+nav a.n{color:var(--ink);text-decoration:none;font-weight:700;padding:9px 18px;border:1.5px solid var(--line);border-radius:99px;background:var(--card);transition:.2s}nav a.n:hover{border-color:var(--ac);color:var(--ac)}
+.hero{display:grid;gap:40px;align-items:center;padding:24px 0 80px}
+@media(min-width:880px){.hero{grid-template-columns:1.1fr .9fr}}
+.rb{display:inline-block;padding:7px 16px;border-radius:99px;background:var(--soft);color:var(--ac2);font-weight:800;font-size:13px;letter-spacing:.3px}
+h1{font-size:clamp(42px,8.5vw,80px);line-height:.98;font-weight:900;margin:16px 0 18px;letter-spacing:-1px}
+h1 .o{color:var(--ac);text-shadow:0 5px 0 var(--line);display:block}
+.lead{font-size:18px;color:var(--mut);max-width:520px;margin:0 0 28px}
+.btn{position:relative;overflow:hidden;display:inline-flex;align-items:center;gap:12px;padding:19px 36px;border-radius:22px;background:linear-gradient(var(--ac),var(--ac2) 190%);color:#fff;font:900 20px inherit;font-family:inherit;text-decoration:none;border:0;cursor:pointer;box-shadow:0 7px 0 var(--ac2),0 18px 32px rgba(245,124,0,.25);transition:transform .15s,box-shadow .15s}
+.btn:active{transform:translateY(5px);box-shadow:0 2px 0 var(--ac2)}
+.btn::after{content:'';position:absolute;top:0;left:-70%;width:40%;height:100%;background:linear-gradient(100deg,transparent,rgba(255,255,255,.5),transparent);transform:skewX(-20deg);animation:sh 3s ease-in-out infinite}
+@keyframes sh{0%,55%{left:-70%}100%{left:140%}}
+.chips{display:flex;flex-wrap:wrap;gap:8px;margin-top:22px}.chips span{padding:6px 14px;border-radius:99px;background:var(--card);border:1.5px solid var(--line);font-size:13px;font-weight:700;color:var(--mut)}
+.ph{width:min(300px,80vw);margin:auto;padding:11px;border-radius:46px;background:var(--ph);box-shadow:0 34px 60px rgba(60,30,0,.2);animation:fl 6s ease-in-out infinite}
+.ph canvas{display:block;width:100%;border-radius:36px}
+@keyframes fl{50%{transform:translateY(-12px) rotate(1.2deg)}}
+.sec{padding:64px 0}.sec.alt{background:var(--bg2);transition:background .6s}
+h2{font-size:clamp(28px,5vw,44px);margin:0 0 8px;font-weight:900;letter-spacing:-.5px}h2+p{color:var(--mut);margin:0 0 32px;max-width:560px}
+.g{display:grid;gap:16px;grid-template-columns:repeat(auto-fit,minmax(240px,1fr))}
+.cd{background:var(--card);border:1.5px solid var(--line);border-radius:26px;padding:26px;transition:transform .3s,box-shadow .3s,border-color .3s}
+.cd:hover{transform:translateY(-6px);box-shadow:0 18px 36px rgba(0,0,0,.08);border-color:var(--ac)}
+.ic{width:52px;height:52px;border-radius:16px;background:var(--soft);display:grid;place-items:center;font-size:26px;margin-bottom:14px}
+.cd h3{margin:0 0 6px;font-size:19px}.cd p{margin:0;color:var(--mut);font-size:15px}
+.st{display:grid;grid-template-columns:repeat(auto-fit,minmax(130px,1fr));gap:12px;text-align:center}
+.st b{display:block;font-size:46px;font-weight:900;color:var(--ac);line-height:1.1}.st span{color:var(--mut);font-weight:700;font-size:14px}
+.mo .cd{border-top:6px solid var(--ac)}
+.stp{counter-reset:s}.stp .cd{position:relative;padding-top:50px}.stp .cd::before{counter-increment:s;content:counter(s);position:absolute;top:-16px;left:24px;width:44px;height:44px;border-radius:50%;background:var(--ac);color:#fff;font-weight:900;font-size:20px;display:grid;place-items:center;box-shadow:0 4px 0 var(--ac2)}
+.sha{margin-top:20px;display:flex;gap:10px;flex-wrap:wrap;align-items:center;background:var(--card);border:1.5px dashed var(--line);border-radius:18px;padding:14px 18px;font-size:13px;color:var(--mut)}
+.sha code{word-break:break-all;color:var(--ink);font-size:12px}.sha button{margin-left:auto;font:inherit;font-weight:800;color:var(--ac);background:var(--soft);border:0;border-radius:12px;padding:8px 14px;cursor:pointer}
+.log{border-left:3px solid var(--line);padding-left:22px;margin-left:8px}.log h3{margin:0 0 4px}.log small{color:var(--mut)}.log ul{margin:6px 0 24px;padding-left:18px;color:var(--mut)}
+details{background:var(--card);border:1.5px solid var(--line);border-radius:20px;padding:18px 22px;margin-bottom:12px}summary{cursor:pointer;font-weight:800;font-size:17px}details p{color:var(--mut);margin:10px 0 0}
+.cta{text-align:center;padding:80px 20px}
+footer{padding:36px 0 90px;border-top:1.5px solid var(--line);color:var(--mut);font-size:14px;text-align:center}
+.rv{opacity:0;transform:translateY(26px);transition:opacity .8s,transform .8s cubic-bezier(.2,.8,.2,1)}.rv.in{opacity:1;transform:none}
+#dock{position:fixed;right:16px;bottom:calc(env(safe-area-inset-bottom,0px) + 16px);z-index:20;text-align:right}
+#db{width:50px;height:50px;border-radius:50%;border:1.5px solid var(--line);background:var(--card);font-size:22px;cursor:pointer;box-shadow:0 8px 20px rgba(0,0,0,.12)}
+#dl{display:none;margin-bottom:10px;background:var(--card);border:1.5px solid var(--line);border-radius:20px;padding:10px;box-shadow:0 12px 30px rgba(0,0,0,.14)}#dl.o{display:block}
+#dl button{display:block;width:100%;text-align:left;font:inherit;font-weight:700;color:var(--ink);background:none;border:0;border-radius:12px;padding:9px 14px;cursor:pointer;white-space:nowrap}#dl button:hover,#dl button.on{background:var(--soft);color:var(--ac)}
+#ts{position:fixed;left:50%;bottom:90px;transform:translate(-50%,20px);background:var(--ink);color:var(--bg);padding:12px 20px;border-radius:16px;opacity:0;transition:.3s;z-index:30;max-width:88vw;text-align:center;pointer-events:none}#ts.s{opacity:1;transform:translate(-50%,0)}
+@media(prefers-reduced-motion:reduce){*{animation:none!important;transition:none!important}.rv{opacity:1;transform:none}}
+
+#pg{position:fixed;top:0;left:0;height:4px;width:0;background:var(--ac);z-index:50}
+.wd{display:inline-block;animation:rise .8s cubic-bezier(.2,.9,.3,1.2) both;animation-delay:calc(var(--i)*.12s + .2s)}
+@keyframes rise{from{opacity:0;transform:translateY(40px) rotate(4deg)}}
+.hero{position:relative}.dc{position:absolute;font-size:42px;z-index:0;filter:drop-shadow(0 8px 10px rgba(0,0,0,.12));animation:fl 5s ease-in-out infinite}
+.mq{position:relative;z-index:2;overflow:hidden;background:var(--ac);color:#fff;transform:rotate(-1.4deg) scaleX(1.05);margin:-34px 0 26px;padding:14px 0;font-weight:900;letter-spacing:2px;box-shadow:0 8px 0 var(--ac2)}
+.mq div{display:flex;width:max-content;animation:mq 24s linear infinite;white-space:nowrap}.mq span{padding:0 22px}@keyframes mq{to{transform:translateX(-50%)}}
+.pw{animation:fl 6s ease-in-out infinite;position:relative;z-index:2}.ph{animation:none;transition:transform .25s;width:min(320px,82vw)}
+.scr{position:relative;aspect-ratio:360/624;overflow:hidden;border-radius:36px;background:#fff;color:#3A2410}
+.scr canvas{position:absolute;inset:0;width:100%;height:100%;border-radius:0}
+.ui{position:absolute;left:0;top:0;width:360px;height:624px;transform-origin:0 0}
+.sc{position:absolute;inset:0;display:none;flex-direction:column;align-items:center;justify-content:center;text-align:center;padding:14px 18px}.sc.on{display:flex}
+.sc.on>*{animation:up .6s cubic-bezier(.2,.9,.3,1.2) both}
+.sc.on>*:nth-child(2){animation-delay:.07s}.sc.on>*:nth-child(3){animation-delay:.14s}.sc.on>*:nth-child(4){animation-delay:.2s}.sc.on>*:nth-child(5){animation-delay:.26s}.sc.on>*:nth-child(6){animation-delay:.32s}.sc.on>*:nth-child(7){animation-delay:.38s}.sc.on>*:nth-child(8){animation-delay:.44s}
+@keyframes up{from{opacity:0;transform:translateY(26px) scale(.95)}}
+#sp{background:radial-gradient(circle at 50% 45%,#FFF4E8,#fff 70%)}
+.vl{display:flex;gap:6px;align-items:flex-end;font-weight:900;font-size:56px;line-height:1;color:#F57C00;text-shadow:0 5px 0 #C25F00}
+.ob{width:42px;height:42px;border-radius:50%;margin-bottom:4px;background:radial-gradient(circle at 35% 30%,#FFB868,#F57C00);box-shadow:inset -4px -5px 0 rgba(194,95,0,.35);animation:ball 2.6s cubic-bezier(.3,0,.7,1) both}
+@keyframes ball{0%{transform:translateY(-330px)}34%{transform:translateY(0) scale(1.25,.75)}42%{transform:translateY(-70px)}52%{transform:translateY(0) scale(1.15,.85)}60%{transform:translateY(-26px)}68%,100%{transform:translateY(0)}}
+.vs{margin-top:16px;color:#A8896E;font-size:13px;font-weight:700;letter-spacing:3px}
+#mn{background:radial-gradient(ellipse at 50% 42%,rgba(255,255,255,.94),rgba(255,255,255,.8) 80%);backdrop-filter:blur(5px);justify-content:flex-start;padding-top:20px}
+.lgm{display:flex;flex-direction:column;align-items:center;margin-bottom:4px}.lgm i{display:block;height:11px;border-radius:4px;background:linear-gradient(#FFB052,#F57C00);box-shadow:0 3px 0 #C25F00;margin-top:3px;animation:sw 2.4s ease-in-out infinite}
+.lgm i:nth-child(1){width:38px}.lgm i:nth-child(2){width:54px;animation-delay:.25s}.lgm i:nth-child(3){width:70px;animation-delay:.5s}@keyframes sw{50%{transform:translateX(7px)}}
+.tt{font-weight:900;color:#F57C00;line-height:1;margin:2px 0 8px}.tt .a{display:block;font-size:24px;letter-spacing:1px;text-shadow:0 3px 0 #FFD9B3}.tt .b{display:block;font-size:50px;text-shadow:0 5px 0 #C25F00,0 9px 0 rgba(194,95,0,.18)}
+.l{display:inline-block;animation:bob 1.7s ease-in-out infinite;animation-delay:calc(var(--i)*.08s)}@keyframes bob{50%{transform:translateY(-6px)}}
+.chm span{display:inline-block;background:#fff;border:1.5px solid #FFD9B3;border-radius:12px;padding:4px 10px;margin:2px;font-size:12px;font-weight:800;box-shadow:0 3px 8px rgba(245,124,0,.1)}
+.nmm{width:100%;margin:8px 0 2px;padding:9px;border:1.5px solid #FFD9B3;border-radius:12px;background:#fff;color:#B99A7E;font-size:14px}
+.skm{display:flex;flex-wrap:wrap;justify-content:center;gap:4px;margin-top:6px}.skm i{width:30px;height:30px;border-radius:50%;border:3px solid #fff;box-shadow:0 0 0 2px #FFD9B3;cursor:pointer;transition:transform .15s}.skm i.on{box-shadow:0 0 0 3px #F57C00;transform:scale(1.14)}
+.mdm{display:flex;gap:5px;flex-wrap:wrap;margin-top:8px;width:100%}.mdm b{flex:1 1 28%;padding:7px 0;border-radius:10px;background:#fff;border:1.5px solid #FFD9B3;font-size:12px}.mdm b.on{background:#F57C00;color:#fff;border-color:#F57C00}.mdm b:last-child{flex-basis:100%}
+.plm{position:relative;overflow:hidden;width:100%;margin:10px 0;padding:13px 0;border-radius:16px;background:linear-gradient(#FFA23A,#F57C00);color:#fff;font-weight:900;font-size:20px;letter-spacing:1px;box-shadow:0 5px 0 #C25F00}
+.sc.on>.plm{animation:up .6s cubic-bezier(.2,.9,.3,1.2) both,pl 1.6s .9s ease-in-out infinite}@keyframes pl{50%{transform:scale(1.04)}}
+.plm::after{content:'';position:absolute;top:0;left:-60%;width:40%;height:100%;background:linear-gradient(100deg,transparent,rgba(255,255,255,.45),transparent);transform:skewX(-20deg);animation:sh 2.6s ease-in-out infinite}
+.plm.g{background:#fff;color:#F57C00;border:1.5px solid #FFD9B3;box-shadow:none;font-size:15px;padding:9px 0;margin-top:0}.plm.g::after{display:none}.sc.on>.plm.g{animation:up .6s both}
+.lbm{width:100%;background:#fff;border:1.5px solid #FFD9B3;border-radius:14px;padding:4px 0;text-align:left;font-size:12px}.lbm h4{margin:0;padding:3px 12px 4px;font-size:10px;color:#A8896E;letter-spacing:1px;text-transform:uppercase}.lbm div{display:flex;justify-content:space-between;padding:3px 12px}.lbm .me{background:#FFF4E8;color:#F57C00;font-weight:800}
+#gm{justify-content:flex-start;padding:0}.hd{position:absolute;top:16px;left:0;right:0}#gs{font-size:68px;font-weight:900;color:#F57C00;line-height:1;text-shadow:0 4px 0 #FFD9B3}
+.gl{width:130px;height:8px;border-radius:4px;background:#FFF4E8;margin:8px auto 0;overflow:hidden}.gl i{display:block;height:100%;width:0;background:#F57C00;border-radius:4px;transition:width .3s}.hd small{display:block;margin-top:4px;font-size:11px;color:#A8896E}
+.rb2{position:absolute;top:14px;width:38px;height:38px;border-radius:50%;background:#fff;border:1.5px solid #FFD9B3;display:flex;align-items:center;justify-content:center;font-size:13px;color:#F57C00}
+.pop2{animation:pop .25s!important}@keyframes pop{40%{transform:scale(1.3)}}
+.pp{position:absolute;left:0;right:0;top:46%;font-weight:900;font-size:22px;color:#F57C00;opacity:0}.sc.on>.pp.s{animation:ppa 1s ease-out}@keyframes ppa{0%{opacity:0;transform:scale(.6) translateY(10px)}15%{opacity:1;transform:scale(1.15)}100%{opacity:0;transform:translateY(-44px)}}
+#ov{background:rgba(255,255,255,.9)}.lbl2{font-size:22px;color:#A8896E;margin-bottom:6px}#rs2{font-size:96px;font-weight:900;color:#F57C00;line-height:1}.nbm{margin:10px auto;background:#F57C00;color:#fff;border-radius:12px;padding:6px 16px;font-weight:800;font-size:15px}.rcm{margin:12px 0 16px;line-height:1.7;font-size:14px}
+.tabs{display:flex;gap:6px;justify-content:center;margin-top:18px;flex-wrap:wrap}.tabs button{font:inherit;font-size:13px;font-weight:800;padding:8px 14px;border-radius:99px;border:1.5px solid var(--line);background:var(--card);color:var(--mut);cursor:pointer;transition:.2s}.tabs button.on{background:var(--ac);color:#fff;border-color:var(--ac)}
+.skl{display:flex;flex-wrap:wrap;gap:14px}.sw{background:var(--card);border:1.5px solid var(--line);border-radius:20px;padding:14px 18px;font:inherit;font-weight:800;color:var(--ink);cursor:pointer;display:flex;flex-direction:column;align-items:center;gap:8px;transition:.25s}.sw:hover{transform:translateY(-4px);border-color:var(--ac)}.sw.on{border-color:var(--ac);box-shadow:0 0 0 3px var(--soft)}.sw span{display:grid;gap:3px;justify-items:center}.sw span i{display:block;height:11px;border-radius:4px}
+.skyc{border-radius:28px;overflow:hidden;border:1.5px solid var(--line);background:var(--card)}.skyc canvas{display:block;width:100%;height:auto}.skb{padding:16px 22px;display:flex;gap:16px;align-items:center;font-weight:800}.skb input{flex:1;accent-color:var(--ac)}
+</style></head><body>
+<div id="pg"></div><canvas id="fx"></canvas>
+<header class="w"><nav><div class="lg"><div class="mk"><i style="width:18px"></i><i style="width:26px"></i><i style="width:34px"></i></div>VELORA</div><a class="n" href="#dl2">Скачать</a></nav>
+<section class="hero"><span class="dc" style="left:-2%;top:4%">🍊</span><span class="dc" style="right:2%;top:10%;font-size:32px;animation-delay:-2s">🍊</span><span class="dc" style="left:46%;bottom:8%;font-size:28px;animation-delay:-3s">✨</span>
+ <div><span class="rb" id="rb"></span>
+ <h1><span class="wd" style="--i:0">Строй</span> <span class="wd" style="--i:1">башню.</span><span class="o"><span class="wd" style="--i:3">Не</span> <span class="wd" style="--i:4">промахнись.</span></span></h1>
+ <p class="lead">Аркада в одно касание: лови момент, ставь блоки идеально ровно и расти от солнечного дня до самого космоса. Без рекламы и донатов.</p>
+ <a class="btn" id="b1" href="game.apk" download>⬇ Скачать APK</a>
+ <div class="chips"><span id="c1"></span><span id="c2"></span><span>Бесплатно</span></div></div>
+ <div class="pw"><div class="ph" id="ph"><div class="scr" id="scr"><canvas id="tw" width="360" height="624"></canvas><div class="ui" id="ui">
+<div class="sc" id="sp"><div class="vl"><span>V</span><span>E</span><span>L</span><span class="ob"></span><span>R</span><span>A</span></div><div class="vs">S T U D I O</div></div>
+<div class="sc" id="mn"><div class="lgm"><i></i><i></i><i></i></div><div class="tt"><span class="a" id="m1"></span><span class="b" id="m2"></span></div><div class="chm"><span>🍊 120</span><span>🏆 39</span><span>🎮 14</span></div><div class="nmm">Твой ник</div><div class="skm" id="skm"></div><div class="mdm"><b class="on">Классика</b><b>Хардкор</b><b>Дзен</b><b>∞ Бесконечность</b></div><div class="plm">Играть</div><div class="lbm"><h4>● Мировой рейтинг · онлайн</h4><div><span>🥇 Лиса</span><span>62</span></div><div><span>🥈 Мандаринка</span><span>51</span></div><div class="me"><span>3. Ты</span><span>39</span></div></div></div>
+<div class="sc" id="gm"><div class="rb2" style="left:12px">❚❚</div><div class="rb2" style="right:12px">🔊</div><div class="hd"><div id="gs">0</div><div class="gl"><i id="gbar"></i></div><small id="gt2">Цель: 10 этажей</small></div><div class="pp" id="pp"></div></div>
+<div class="sc" id="ov"><div class="lbl2">Башня рухнула</div><div id="rs2">0</div><div class="nbm">🏆 Новый рекорд!</div><div class="rcm" id="rcm"></div><div class="plm">Ещё раз</div><div class="plm g">Меню</div></div>
+</div></div></div><div class="tabs" id="tabs"><button data-s="sp">Заставка</button><button data-s="mn">Меню</button><button data-s="gm">Игра</button><button data-s="ov">Финиш</button></div></div>
+</section></header><div class="mq"><div><span>БЕЗ РЕКЛАМЫ ✦ 4 РЕЖИМА ✦ 14 СКИНОВ ✦ МИРОВОЙ РЕЙТИНГ ✦ ОТ ДНЯ ДО КОСМОСА ✦</span><span>БЕЗ РЕКЛАМЫ ✦ 4 РЕЖИМА ✦ 14 СКИНОВ ✦ МИРОВОЙ РЕЙТИНГ ✦ ОТ ДНЯ ДО КОСМОСА ✦</span></div></div>
+<main>
+<section class="sec rv"><div class="w st"><div><b data-n="4">0</b><span>режима</span></div><div><b data-n="14">0</b><span>скинов</span></div><div><b data-n="0">0</b><span>рекламы</span></div><div><b>∞</b><span>этажей</span></div></div></section>
+<section class="sec alt"><div class="w"><h2 class="rv">Просто, но не отпускает</h2><p class="rv">Один палец, одна механика — и сотни попыток побить свой рекорд.</p>
+<div class="g">
+<div class="cd rv"><div class="ic">🎯</div><h3>Тайминг решает</h3><p>Зона «Идеально» считается в процентах от ширины блока — честно на любом экране.</p></div>
+<div class="cd rv"><div class="ic">🌌</div><h3>От дня до космоса</h3><p>В режиме «Бесконечность» небо плавно меняется: закат, ночь, звёзды и планета.</p></div>
+<div class="cd rv"><div class="ic">🍊</div><h3>Монеты и скины</h3><p>14 оформлений блоков — от апельсина до радуги. Открываются за игру, не за деньги.</p></div>
+<div class="cd rv"><div class="ic">🏆</div><h3>Мировой рейтинг</h3><p>Участие по желанию. Ник и рекорд можно удалить с сервера в один тап.</p></div>
+<div class="cd rv"><div class="ic">🎶</div><h3>Живой звук</h3><p>Ноты комбо растут по гамме, а заставка играет настоящую маримбу.</p></div>
+<div class="cd rv"><div class="ic">🛡️</div><h3>Честная игра</h3><p>Без рекламы, без лутбоксов, без слежки. Только башня и ты.</p></div>
+</div></div></section>
+<section class="sec"><div class="w mo"><h2 class="rv">Четыре режима</h2><p class="rv">Выбирай настроение: от медитации до испытания на прочность.</p>
+<div class="g">
+<div class="cd rv"><h3>Классика</h3><p>Скорость растёт с каждым этажом. Одна жизнь, чистый скилл.</p></div>
+<div class="cd rv"><h3>Хардкор</h3><p>Быстрее и строже. Зато монет вдвое больше.</p></div>
+<div class="cd rv"><h3>Дзен</h3><p>Спокойный темп и три жизни. Для вечера с чаем.</p></div>
+<div class="cd rv"><h3>∞ Бесконечность</h3><p>Мир меняется вместе с высотой. Продержись как можно дольше.</p></div>
+</div></div></section>
+<section class="sec"><div class="w"><h2 class="rv">Скины на любой вкус</h2><p class="rv">Нажми на скин — башня в телефоне перекрасится. В игре их 14.</p><div class="skl rv" id="skl"></div></div></section>
+<section class="sec alt"><div class="w"><h2 class="rv">От дня до космоса</h2><p class="rv">Двигай ползунок — так меняется небо в режиме «Бесконечность».</p><div class="skyc rv"><canvas id="sk" width="900" height="300"></canvas><div class="skb"><span id="skt" style="min-width:140px">Этаж 0 · День</span><input type="range" id="skr" min="0" max="110" value="0"></div></div></div></section>
+<section class="sec alt" id="dl2"><div class="w"><h2 class="rv">Установка за минуту</h2><p class="rv">Игра распространяется файлом APK — вне магазина приложений.</p>
+<div class="g stp">
+<div class="cd rv"><h3>Скачайте файл</h3><p>Нажмите «Скачать APK» на этой странице.</p></div>
+<div class="cd rv"><h3>Разрешите установку</h3><p>Телефон спросит разрешение для браузера — подтвердите в настройках.</p></div>
+<div class="cd rv"><h3>Откройте и играйте</h3><p>Нажмите на файл, затем «Установить». Готово!</p></div></div>
+<div class="sha rv"><span>SHA-256:</span><code id="sh"></code><button id="cp">Копировать</button></div></div></section>
+<section class="sec"><div class="w"><h2 class="rv">Что нового</h2><p class="rv">История обновлений.</p><div class="log rv" id="log"></div></div></section>
+<section class="sec alt"><div class="w"><h2 class="rv">Вопросы</h2><p class="rv"></p>
+<details class="rv"><summary>Это безопасно?</summary><p>Сверьте контрольную сумму SHA-256 файла с той, что указана выше. Если совпала — файл тот же, что выложили мы.</p></details>
+<details class="rv"><summary>Есть ли реклама и платные функции?</summary><p>Нет. Монеты зарабатываются игрой, все скины открываются без оплаты.</p></details>
+<details class="rv"><summary>Какие данные собираются?</summary><p>Только если вы включили мировой рейтинг: ник и рекорд. Их можно удалить кнопкой «удалить мои данные» в меню игры.</p></details>
+<details class="rv"><summary>Будут ли обновления?</summary><p>Да — в том числе праздничные: оформление игры и этого сайта меняется к Новому году, 8 Марта, Хэллоуину и не только.</p></details>
+</div></section>
+<section class="cta rv"><h2>Готов построить башню?</h2><p style="color:var(--mut);margin:0 0 26px">Бесплатно. Без регистрации.</p><a class="btn" id="b2" href="game.apk" download>⬇ Скачать APK</a></section>
+</main>
+<footer><div class="w">© VELORA STUDIO · Апельсиновая башня<br><small id="ft"></small></div></footer>
+<div id="dock"><div id="dl"></div><button id="db" aria-label="Тема оформления">🎨</button></div><div id="ts"></div>
+<script>
+const $=id=>document.getElementById(id);
+/* ===== НАСТРОЙКИ. Всё это можно менять в config.json без правки страницы ===== */
+const CFG={version:'1.0.1',size:'6,9 МБ',apk:'game.apk',date:'2026-12-07',theme:'auto',
+ sha:'1b8f19fcc8f7db4269ab71988d511272fe87be54d31c89716ba6b19bb6cc53ed',
+ log:[{v:'1.0.1',d:'2026-12-07',t:['Заставка VELORA с живой музыкой','Режим «Бесконечность» и 14 скинов','Мировой рейтинг, пауза, ветер с 25 этажа']}],themes:[]};
+/* Праздничные темы: from/to в формате ММ-ДД, v — цвета, fx — эффект (snow, petals, embers, dust) */
+const T=[
+{id:'classic',name:'🍊 Классика',v:{},fx:'dust',tag:'Версия {v} · Android'},
+{id:'newyear',name:'🎄 Новый год',from:'12-15',to:'01-10',fx:'snow',tag:'🎄 С Новым годом! Праздничное оформление',v:{bg2:'#EAF6EE',ink:'#17352A',mut:'#5F8A72',ac:'#D63B2F',ac2:'#9E2219',soft:'#FBDDD8',line:'#CDE6D6',ph:'#17352A'}},
+{id:'mar8',name:'🌷 8 Марта',from:'03-01',to:'03-09',fx:'petals',tag:'🌷 С 8 Марта! Весеннее оформление',v:{bg2:'#FFF0F6',ink:'#4A1D35',mut:'#A56B88',ac:'#E0559A',ac2:'#B03577',soft:'#FFD9EA',line:'#F8CFE2',ph:'#4A1D35'}},
+{id:'summer',name:'☀️ Лето',from:'06-01',to:'08-31',fx:'dust',tag:'☀️ Летнее настроение — играйте на солнце',v:{bg2:'#FFF8DC',ink:'#2B3A38',mut:'#6F8F8B',ac:'#F29A0B',ac2:'#B5700A',soft:'#FFEDB8',line:'#F8DD93',ph:'#2B3A38'}},
+{id:'halloween',name:'🎃 Хэллоуин',from:'10-24',to:'11-01',fx:'embers',tag:'🎃 Хэллоуин: башня в ночи',v:{bg:'#17101F',bg2:'#21152F',ink:'#F6E9D8',mut:'#A894B8',ac:'#F57C00',ac2:'#B85A00',soft:'#33224A',line:'#3B2A55',card:'#1F1429',ph:'#0A0610'}}];
+/* ===== движок тем ===== */
+let TH=T,cur=T[0],FX='dust';
+const md=d=>('0'+(d.getMonth()+1)).slice(-2)+'-'+('0'+d.getDate()).slice(-2);
+function pick(){let q='';try{q=new URLSearchParams(location.search).get('theme')||''}catch(e){}q=q||CFG.theme||'auto';
+ if(q!=='auto')return TH.find(t=>t.id===q)||TH[0];const m=md(new Date());
+ return TH.find(t=>t.from&&(t.from<=t.to?m>=t.from&&m<=t.to:m>=t.from||m<=t.to))||TH[0]}
+const BASE=Object.assign({},...[T[0]].map(()=>({bg:'#fff',bg2:'#FFF4E8',ink:'#3A2410',mut:'#8F7358',ac:'#F57C00',ac2:'#C25F00',soft:'#FFE9D2',line:'#FFD9B3',card:'#fff',ph:'#3A2410'})));
+function apply(t){cur=t;const s=document.documentElement.style,v=Object.assign({},BASE,t.v);for(const k in v)s.setProperty('--'+k,v[k]);
+ document.documentElement.style.colorScheme=v.bg==='#17101F'?'dark':'light';FX=t.fx||'dust';mkp();
+ $('rb').textContent=(t.tag||'').replace('{v}',CFG.version);
+ document.querySelectorAll('#dl button').forEach(b=>b.classList.toggle('on',b.dataset.id===t.id));hue()}
+/* ===== частицы ===== */
+const fc=$('fx'),f=fc.getContext('2d');let P=[];const RM=matchMedia('(prefers-reduced-motion:reduce)').matches;
+function rsz(){fc.width=innerWidth;fc.height=innerHeight}rsz();addEventListener('resize',rsz);
+function mkp(){P=Array.from({length:FX==='snow'?70:34},()=>({x:Math.random()*fc.width,y:Math.random()*fc.height,r:2+Math.random()*3.5,v:.3+Math.random()*.9,p:Math.random()*6}))}
+function fxl(t){f.clearRect(0,0,fc.width,fc.height);if(!RM)P.forEach(p=>{const k=FX;
+ if(k==='snow'){p.y+=p.v;p.x+=Math.sin(t/900+p.p)*.5;f.fillStyle='rgba(150,195,220,.75)';f.beginPath();f.arc(p.x,p.y,p.r,0,7);f.fill()}
+ else if(k==='petals'){p.y+=p.v*.8;p.x+=Math.sin(t/700+p.p)*.9;f.fillStyle='rgba(240,125,175,.55)';f.beginPath();f.ellipse(p.x,p.y,p.r*1.8,p.r,t/600+p.p,0,7);f.fill()}
+ else if(k==='embers'){p.y-=p.v*.7;p.x+=Math.sin(t/800+p.p)*.4;f.fillStyle='rgba(245,124,0,.6)';f.beginPath();f.arc(p.x,p.y,p.r*.8,0,7);f.fill()}
+ else{p.y-=p.v*.35;p.x+=Math.sin(t/1000+p.p)*.3;f.fillStyle='rgba(245,160,60,.28)';f.beginPath();f.arc(p.x,p.y,p.r,0,7);f.fill()}
+ if(p.y>fc.height+12)p.y=-12;if(p.y<-12)p.y=fc.height+12;if(p.x>fc.width+12)p.x=-12;if(p.x<-12)p.x=fc.width+12});requestAnimationFrame(fxl)}
+/* ===== башня и телефон ===== */
+const SKP=[['Апельсин',22,8,82,56,9],['Мандарин',30,6,86,58,8],['Персик',14,6,80,72,6],['Закат',24,16,84,60,8],['Лагуна',205,8,60,58,7],['Мята',150,10,42,58,7],['Сирень',272,10,38,68,7],['Радуга',180,175,68,62,6]];
+let SKI=0;const colS=(i,k=SKI)=>{const s=SKP[k];return `hsl(${s[1]+s[2]*Math.sin(i*.2)} ${s[3]}% ${s[4]+s[5]*Math.sin(i*.45)}%)`};
+function hue(){}
+const ATM=[[[255,248,240],[255,255,255]],[[255,217,179],[255,241,227]],[[107,74,122],[242,166,110]],[[43,36,71],[90,63,107]],[[21,18,43],[43,36,71]],[[11,10,26],[26,21,51]]],SN=['День','Вечереет','Закат','Ночь','Космос'];
+const tc=$('tw'),x=tc.getContext('2d'),W=360,H=624,BH=34,base=H*.78,GL=[10,25,50],ORD=['sp','mn','gm','ov'],SCN={sp:3800,mn:5200,gm:0,ov:3800};
+let B,cu,fp,fxp,rg,cam,fade,cb,sc='sp',tm;
+function rset(){B=[{x:72,w:216,sq:0}];fp=[];fxp=[];rg=[];cam=0;fade=0;cb=0;nx()}
+function nx(){const l=B[B.length-1];cu={x:0,w:l.w,d:1,yo:-100,tol:Math.random()<.5?3:8+Math.random()*26}}
+function hudu(){const s=B.length-1,g=GL.find(v=>v>s)||s+50,p=GL.filter(v=>v<=s).pop()||0,e=$('gs');e.textContent=s;e.classList.remove('pop2');void e.offsetWidth;e.classList.add('pop2');$('gbar').style.width=(s-p)/(g-p)*100+'%';$('gt2').textContent='Цель: '+g+' этажей'}
+function popup(s){const p=$('pp');p.textContent=s;p.classList.remove('s');void p.offsetWidth;p.classList.add('s')}
+function conf(px,py){for(let i=0;i<16;i++){const a=Math.random()*6.28,s=1.5+Math.random()*4;fxp.push({x:px,y:py,vx:Math.cos(a)*s,vy:Math.abs(Math.sin(a))*s+1,l:1,c:colS(B.length+i*3),s:3+Math.random()*4})}}
+function blk(px,py,w,f){const h=BH-1,d=7,e=4;x.fillStyle=f;x.beginPath();x.moveTo(px+w,py);x.lineTo(px+w+d,py-e);x.lineTo(px+w+d,py+h-e);x.lineTo(px+w,py+h);x.fill();x.fillStyle='rgba(90,35,0,.3)';x.fill();x.fillStyle=f;x.beginPath();x.moveTo(px,py);x.lineTo(px+d,py-e);x.lineTo(px+w+d,py-e);x.lineTo(px+w,py);x.fill();x.fillStyle='rgba(255,255,255,.4)';x.fill();x.fillStyle=f;x.beginPath();x.roundRect?x.roundRect(px,py,w,h,5):x.rect(px,py,w,h);x.fill();x.fillStyle='rgba(255,255,255,.22)';x.fillRect(px+4,py+3,Math.max(0,w-8),3)}
+function tw(){
+ const n=B.length,l=B[n-1],live=sc==='gm'||sc==='mn';
+ if(live&&!fade){cu.yo+=(0-cu.yo)*.2;cu.x+=cu.d*(3+n*.12);if(cu.x<=0){cu.x=0;cu.d=1}if(cu.x>=W-cu.w){cu.x=W-cu.w;cu.d=-1}
+  if(cu.yo>-3&&Math.abs(cu.x-l.x)<=cu.tol){const dx=cu.x-l.x,ad=Math.abs(dx),wy=n*BH;
+   if(ad<=5){cb++;B.push({x:l.x,w:l.w,sq:1});rg.push({x:l.x,w:l.w,y:wy,l:1});conf(l.x+l.w/2,wy);if(sc==='gm')popup('ИДЕАЛЬНО'+(cb>1?' ×'+cb:''))}
+   else{cb=0;const o=l.w-ad;fp.push({x:dx>0?cu.x+o:cu.x,w:ad,y:wy,v:0,vx:dx>0?1.5:-1.5,i:n});B.push({x:dx>0?cu.x:l.x,w:o,sq:.8})}
+   if(sc==='gm')hudu();
+   if(B.length>(sc==='gm'?17:12)){if(sc==='gm')fade=.01;else rset()}else nx()}}
+ if(fade){fade+=.02;if(fade>=1){fade=0;go('ov')}}
+ cam+=(Math.max(0,(B.length-6)*BH)-cam)*.1;
+ const t=performance.now()/1000,gr=x.createLinearGradient(0,0,0,H);gr.addColorStop(0,'#FFFBF6');gr.addColorStop(1,'#fff');x.fillStyle=gr;x.fillRect(0,0,W,H);
+ x.fillStyle='#FFE3C4';x.beginPath();x.arc(W*.8,H*.17,52,0,7);x.fill();x.fillStyle='#FFD3A3';x.beginPath();x.arc(W*.8,H*.17,36,0,7);x.fill();
+ x.fillStyle='rgba(255,238,220,.9)';for(let i=0;i<4;i++){const cx=(i*150+t*14*(.6+i%3*.4))%(W+240)-120,cy=(H*.1+i*H*.15+cam*.1*(1+i%2))%(H*.8);x.beginPath();x.arc(cx,cy,22,0,7);x.arc(cx+26,cy+5,28,0,7);x.arc(cx+54,cy+1,20,0,7);x.fill()}
+ [['#FFE9D2',.6,60,.014],['#FFDDB8',.35,44,.022]].forEach(([c,k,a,f],j)=>{x.fillStyle=c;x.beginPath();x.moveTo(0,H);for(let px=0;px<=W;px+=18)x.lineTo(px,base+cam*k+18-j*12-a*.5*(1+Math.sin(px*f+j*2)));x.lineTo(W,H);x.fill()});
+ x.fillStyle='#FFE0BF';x.fillRect(0,base+cam,W,H);x.fillStyle='#FFD0A0';x.fillRect(0,base+cam,W,4);
+ B.forEach((b,i)=>blk(b.x,base-i*BH+cam-BH,b.w,colS(i)));
+ if(live&&!fade)blk(cu.x,base-n*BH+cam-BH+cu.yo,cu.w,colS(n));
+ fp.forEach(p=>{p.v+=.6;p.y-=p.v;p.x+=p.vx;blk(p.x,base-p.y+cam-BH,p.w,colS(p.i))});fp=fp.filter(p=>base-p.y+cam<H+120);
+ rg.forEach(r=>{const k=1-r.l;x.globalAlpha=r.l;x.strokeStyle='#F57C00';x.lineWidth=3;x.beginPath();x.roundRect?x.roundRect(r.x-k*18,base-r.y+cam-BH-k*10,r.w+k*36,BH+k*10,8):x.rect(r.x,base-r.y+cam-BH,r.w,BH);x.stroke();r.l-=.04});rg=rg.filter(r=>r.l>0);x.globalAlpha=1;
+ fxp.forEach(p=>{p.vy-=.3;p.y+=p.vy;p.x+=p.vx;p.l-=.025;x.globalAlpha=Math.max(0,p.l);x.fillStyle=p.c;x.fillRect(p.x,base-p.y+cam,p.s,p.s)});fxp=fxp.filter(p=>p.l>0);x.globalAlpha=1;
+ requestAnimationFrame(tw)}
+function go(n){sc=n;clearTimeout(tm);ORD.forEach(k=>$(k).classList.toggle('on',k===n));document.querySelectorAll('#tabs button').forEach(b=>b.classList.toggle('on',b.dataset.s===n));
+ if(n==='gm'){rset();hudu()}if(n==='mn')rset();
+ if(n==='ov'){const T0=performance.now(),s=B.length-1;$('rcm').innerHTML='+'+s*3+' 🍊 · Рекорд: '+s+'<br>Место в рейтинге: 2';(function f(){const k=Math.min(1,(performance.now()-T0)/700);$('rs2').textContent=Math.round(s*k);k<1&&requestAnimationFrame(f)})()}
+ if(SCN[n])tm=setTimeout(()=>go(ORD[(ORD.indexOf(n)+1)%4]),SCN[n])}
+function setSk(i){SKI=i;document.querySelectorAll('#skm i,.sw').forEach(e=>e.classList.toggle('on',+e.dataset.i===i));sky()}
+function sky(){const n=+$('skr').value,pa=Math.min(n/110,1),q=Math.min(pa*5,4.999),i=q|0,u=q-i,A=ATM[i],C=ATM[i+1],m=(a,b)=>`rgb(${a.map((v,j)=>Math.round(v+(b[j]-v)*u)).join(',')})`,c=$('sk'),g=c.getContext('2d'),w=c.width,h=c.height,gr=g.createLinearGradient(0,0,0,h);
+ gr.addColorStop(0,m(A[0],C[0]));gr.addColorStop(1,m(A[1],C[1]));g.fillStyle=gr;g.fillRect(0,0,w,h);
+ const sa=Math.max(0,Math.min(1,(pa-.35)/.35)),sp=Math.max(0,(pa-.7)/.3);g.fillStyle='#FFF1E3';
+ for(let k=0;k<80;k++){g.globalAlpha=sa*(.4+.4*Math.sin(k*3.1));g.beginPath();g.arc((k*137.5%1000)/1000*w,(k*71.3%1000)/1000*h,.8+(k%4)*.5,0,7);g.fill()}
+ g.globalAlpha=Math.max(0,1-pa/.55);g.fillStyle='#FFE3C4';g.beginPath();g.arc(w*.78,h*(.25+pa*.6),46,0,7);g.fill();
+ g.globalAlpha=sp;const g2=g.createRadialGradient(w*.22,h*.35,4,w*.22,h*.35,58);g2.addColorStop(0,'#F0B088');g2.addColorStop(1,'#5A3F6B');g.fillStyle=g2;g.beginPath();g.arc(w*.22,h*.35,58,0,7);g.fill();g.strokeStyle='rgba(255,220,190,.55)';g.lineWidth=4;g.beginPath();g.ellipse(w*.22,h*.35,100,24,-.3,0,7);g.stroke();g.globalAlpha=1;
+ for(let k=0;k<Math.min(n/4+1,13);k++){g.fillStyle=colS(k);g.fillRect(w/2-70+k%2*4,h-16-k*17,140-k*3,15)}
+ $('skt').textContent='Этаж '+n+' · '+SN[Math.min(4,Math.round(q))]}
+function fit(){$('ui').style.transform='scale('+$('scr').clientWidth/360+')'}
+function initPhone(){
+ const sp=(s,o)=>[...s].map((ch,i)=>`<span class="l" style="--i:${i+o}">${ch}</span>`).join('');
+ $('m1').innerHTML=sp('АПЕЛЬСИНОВАЯ',0);$('m2').innerHTML=sp('БАШНЯ',4);
+ $('skm').innerHTML=SKP.map((s,i)=>`<i data-i="${i}" style="background:linear-gradient(135deg,${colS(0,i)},${colS(5,i)},${colS(10,i)})"></i>`).join('');
+ $('skl').innerHTML=SKP.map((s,i)=>`<button class="sw" data-i="${i}"><span>${[0,3,6].map(k=>`<i style="width:${70-k*4}px;background:${colS(k,i)}"></i>`).join('')}</span>${s[0]}</button>`).join('');
+ $('skm').onclick=e=>{const i=e.target.dataset.i;if(i!=null)setSk(+i)};
+ $('skl').onclick=e=>{const b=e.target.closest('.sw');if(!b)return;setSk(+b.dataset.i);toast('Скин «'+SKP[+b.dataset.i][0]+'» — смотри в телефоне');scrollTo({top:0,behavior:'smooth'});go('gm')};
+ $('tabs').onclick=e=>{const s=e.target.dataset.s;s&&go(s)};$('skr').oninput=sky;
+ fit();addEventListener('resize',fit);rset();setSk(0);go('sp');requestAnimationFrame(tw);
+ const ph=$('ph'),hr=document.querySelector('.hero'),dc=document.querySelectorAll('.dc');
+ hr.onpointermove=e=>{const r=hr.getBoundingClientRect(),dx=(e.clientX-r.left)/r.width-.5,dy=(e.clientY-r.top)/r.height-.5;ph.style.transform=`perspective(900px) rotateY(${dx*14}deg) rotateX(${-dy*10}deg)`;dc.forEach((d,i)=>d.style.translate=`${dx*(24+i*12)}px ${dy*(16+i*8)}px`)};
+ hr.onpointerleave=()=>{ph.style.transform=''};
+ addEventListener('scroll',()=>{const s=scrollY,m=document.documentElement.scrollHeight-innerHeight;$('pg').style.width=(s/m*100)+'%';dc.forEach((d,i)=>d.style.marginTop=(-s*(.08+i*.05))+'px')},{passive:true});
+ document.querySelectorAll('[data-n]').forEach(el=>{const o=new IntersectionObserver(es=>{if(es[0].isIntersecting){o.disconnect();const n=+el.dataset.n,T0=performance.now();(function f(){const k=Math.min(1,(performance.now()-T0)/1200);el.textContent=Math.round(n*(1-Math.pow(1-k,3)));k<1&&requestAnimationFrame(f)})()}});o.observe(el)})}
+/* ===== интерфейс ===== */
+function toast(s){const t=$('ts');t.textContent=s;t.classList.add('s');clearTimeout(t._h);t._h=setTimeout(()=>t.classList.remove('s'),3200)}
+async function dl(e){e.preventDefault();try{const r=await fetch(CFG.apk,{method:'HEAD'});if(!r.ok)throw 0;location.href=CFG.apk}catch(_){toast('Файл APK ещё не загружен на хостинг. Положите его рядом с index.html.')}}
+function boot(){
+ const ex=CFG.themes||[];TH=T.map(t=>Object.assign({},t,ex.find(e=>e.id===t.id)||{})).concat(ex.filter(e=>!T.find(t=>t.id===e.id)));
+ $('dl').innerHTML=TH.map(t=>`<button data-id="${t.id}">${t.name}</button>`).join('');
+ $('dl').onclick=e=>{const id=e.target.dataset.id;if(!id)return;apply(TH.find(t=>t.id===id));try{history.replaceState(null,'','?theme='+id)}catch(_){}};
+ $('db').onclick=()=>$('dl').classList.toggle('o');
+ $('c1').textContent='v'+CFG.version;$('c2').textContent=CFG.size;$('sh').textContent=CFG.sha;
+ $('ft').textContent='Обновлено: '+CFG.date;
+ $('log').innerHTML=(CFG.log||[]).map(l=>`<h3>v${l.v}</h3><small>${l.d}</small><ul>${l.t.map(s=>`<li>${s}</li>`).join('')}</ul>`).join('');
+ $('b1').href=$('b2').href=CFG.apk;$('b1').onclick=$('b2').onclick=dl;
+ $('cp').onclick=()=>{try{navigator.clipboard.writeText(CFG.sha);toast('Контрольная сумма скопирована')}catch(_){toast('Выделите и скопируйте вручную')}};
+ apply(pick());initPhone();requestAnimationFrame(fxl);
+ const io='IntersectionObserver'in window?new IntersectionObserver(es=>es.forEach(e=>{if(e.isIntersecting){e.target.classList.add('in');io.unobserve(e.target)}}),{threshold:.12}):null;
+ document.querySelectorAll('.rv').forEach((el,i)=>{el.style.transitionDelay=(i%4)*.07+'s';io?io.observe(el):el.classList.add('in')})}
+fetch('config.json',{cache:'no-store'}).then(r=>r.ok?r.json():{}).catch(()=>({})).then(j=>{Object.assign(CFG,j);boot()});
+</script></body></html>
