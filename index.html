@@ -1,8 +1,8 @@
 <!DOCTYPE html>
 <html lang="ru"><head><meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
-<title>Апельсиновая башня — скачать APK</title>
-<meta name="description" content="Аркада в одно касание: стройте башню от солнечного дня до космоса. Без рекламы.">
+<title>Апельсиновая башня — играй, строй, создавай свою версию</title>
+<meta name="description" content="Апельсиновая башня от VELORA: аркада в одно касание, оригинальная версия и бесплатные персональные версии игры.">
 <style>
 :root{--bg:#fff;--bg2:#FFF4E8;--ink:#3A2410;--mut:#8F7358;--ac:#F57C00;--ac2:#C25F00;--soft:#FFE9D2;--line:#FFD9B3;--card:#fff;--ph:#3A2410;box-sizing:border-box;color-scheme:light}
 *{box-sizing:border-box}html{scroll-behavior:smooth}
@@ -45,11 +45,7 @@ h2{font-size:clamp(28px,5vw,44px);margin:0 0 8px;font-weight:900;letter-spacing:
 details{background:var(--card);border:1.5px solid var(--line);border-radius:20px;padding:18px 22px;margin-bottom:12px}summary{cursor:pointer;font-weight:800;font-size:17px}details p{color:var(--mut);margin:10px 0 0}
 .cta{text-align:center;padding:80px 20px}
 footer{padding:36px 0 90px;border-top:1.5px solid var(--line);color:var(--mut);font-size:14px;text-align:center}
-.rv{opacity:0;transform:translateY(26px);transition:opacity .8s,transform .8s cubic-bezier(.2,.8,.2,1)}.rv.in{opacity:1;transform:none}
-#dock{position:fixed;right:16px;bottom:calc(env(safe-area-inset-bottom,0px) + 16px);z-index:20;text-align:right}
-#db{width:50px;height:50px;border-radius:50%;border:1.5px solid var(--line);background:var(--card);font-size:22px;cursor:pointer;box-shadow:0 8px 20px rgba(0,0,0,.12)}
-#dl{display:none;margin-bottom:10px;background:var(--card);border:1.5px solid var(--line);border-radius:20px;padding:10px;box-shadow:0 12px 30px rgba(0,0,0,.14)}#dl.o{display:block}
-#dl button{display:block;width:100%;text-align:left;font:inherit;font-weight:700;color:var(--ink);background:none;border:0;border-radius:12px;padding:9px 14px;cursor:pointer;white-space:nowrap}#dl button:hover,#dl button.on{background:var(--soft);color:var(--ac)}
+.rv{opacity:0;transform:translateY(26px);transition:opacity .8s,transform .8s cubic-bezier(.2,.8,.3,1)}.rv.in{opacity:1;transform:none}
 #ts{position:fixed;left:50%;bottom:90px;transform:translate(-50%,20px);background:var(--ink);color:var(--bg);padding:12px 20px;border-radius:16px;opacity:0;transition:.3s;z-index:30;max-width:88vw;text-align:center;pointer-events:none}#ts.s{opacity:1;transform:translate(-50%,0)}
 @media(prefers-reduced-motion:reduce){*{animation:none!important;transition:none!important}.rv{opacity:1;transform:none}}
 
@@ -95,10 +91,101 @@ footer{padding:36px 0 90px;border-top:1.5px solid var(--line);color:var(--mut);f
 .tabs{display:flex;gap:6px;justify-content:center;margin-top:18px;flex-wrap:wrap}.tabs button{font:inherit;font-size:13px;font-weight:800;padding:8px 14px;border-radius:99px;border:1.5px solid var(--line);background:var(--card);color:var(--mut);cursor:pointer;transition:.2s}.tabs button.on{background:var(--ac);color:#fff;border-color:var(--ac)}
 .skl{display:flex;flex-wrap:wrap;gap:14px}.sw{background:var(--card);border:1.5px solid var(--line);border-radius:20px;padding:14px 18px;font:inherit;font-weight:800;color:var(--ink);cursor:pointer;display:flex;flex-direction:column;align-items:center;gap:8px;transition:.25s}.sw:hover{transform:translateY(-4px);border-color:var(--ac)}.sw.on{border-color:var(--ac);box-shadow:0 0 0 3px var(--soft)}.sw span{display:grid;gap:3px;justify-items:center}.sw span i{display:block;height:11px;border-radius:4px}
 .skyc{border-radius:28px;overflow:hidden;border:1.5px solid var(--line);background:var(--card)}.skyc canvas{display:block;width:100%;height:auto}.skb{padding:16px 22px;display:flex;gap:16px;align-items:center;font-weight:800}.skb input{flex:1;accent-color:var(--ac)}
+
+/* ===== VELORA polish: fixed visual identity, lighter motion, clearer navigation ===== */
+:root{--bg:#fffdf9;--bg2:#fff4e8;--ink:#302014;--mut:#866d56;--ac:#f07816;--ac2:#b94f08;--soft:#ffead6;--line:#f4d3b3;--card:#fff;--ph:#302014;--shadow:0 24px 70px rgba(104,55,15,.10)}
+body{background:radial-gradient(ellipse at 82% 3%,rgba(255,198,135,.20),transparent 33%),radial-gradient(ellipse at 5% 34%,rgba(255,227,195,.25),transparent 35%),var(--bg);}
+.topnav{max-width:1080px;margin:0 auto;min-height:76px;gap:18px}
+.brand-link{text-decoration:none;flex-shrink:0}
+.navlinks{display:flex;align-items:center;gap:clamp(14px,3vw,34px);margin-left:auto}
+.navlinks a{color:var(--mut);text-decoration:none;font-size:14px;font-weight:800;transition:color .2s,transform .2s}
+.navlinks a:hover{color:var(--ac);transform:translateY(-2px)}
+.nav-download{white-space:nowrap;display:inline-flex;gap:8px;align-items:center}
+.nav-download span{font-size:17px;transition:transform .2s}.nav-download:hover span{transform:translate(2px,-2px)}
+.hero{padding-top:42px;padding-bottom:92px;isolation:isolate}
+.hero::before{content:"";position:absolute;z-index:-1;width:min(460px,100%);height:460px;right:0;top:-60px;border-radius:50%;background:radial-gradient(circle,rgba(255,177,96,.18),rgba(255,177,96,0) 68%);pointer-events:none}
+h1{letter-spacing:-2.3px;text-wrap:balance}
+h1 .o{text-shadow:0 7px 0 rgba(244,174,113,.22)}
+.lead{line-height:1.7}
+.btn{background:linear-gradient(135deg,#ff9a37 0%,#ed7512 52%,#bf4f08 100%);box-shadow:0 7px 0 #a94708,0 18px 34px rgba(224,105,14,.22);transition:transform .22s cubic-bezier(.2,.8,.2,1),box-shadow .22s,filter .22s}
+.btn:hover{transform:translateY(-4px);filter:saturate(1.08);box-shadow:0 9px 0 #a94708,0 24px 42px rgba(224,105,14,.26)}
+.btn:active{transform:translateY(3px) scale(.99);box-shadow:0 3px 0 #a94708}
+.ph{border:1px solid rgba(255,255,255,.55);box-shadow:0 38px 80px rgba(60,30,0,.24),0 0 0 8px rgba(255,255,255,.32)}
+.scr{box-shadow:inset 0 0 0 1px rgba(255,255,255,.55)}
+.sec{padding:76px 0}
+.cd{box-shadow:0 8px 26px rgba(91,49,15,.035);backdrop-filter:blur(8px)}
+.cd:hover{box-shadow:0 22px 48px rgba(91,49,15,.11)}
+.ic{box-shadow:inset 0 1px 0 rgba(255,255,255,.8)}
+.rv{transform:translateY(30px) scale(.985);transition:opacity .75s,transform .8s cubic-bezier(.16,1,.3,1)}
+.rv.in{transform:translateY(0) scale(1)}
+.dc{filter:drop-shadow(0 10px 12px rgba(116,65,21,.14));will-change:transform}
+.mq{transform:none;background:linear-gradient(100deg,#e96c0d,#ff9e38 48%,#dd5d0b);box-shadow:0 7px 0 #b74b09,0 16px 30px rgba(190,89,13,.14)}
+.tabs button{transition:transform .22s,background .22s,color .22s,box-shadow .22s}
+.tabs button:hover{transform:translateY(-2px)}
+.tabs button.on{box-shadow:0 5px 12px rgba(222,104,17,.22)}
+#ts{z-index:60;backdrop-filter:blur(14px);box-shadow:0 14px 34px rgba(49,31,17,.18)}
+
+.order-sec{position:relative;overflow:hidden;background:linear-gradient(145deg,#fff8ef 0%,#fff 48%,#fff2e4 100%)}
+.order-sec::before,.order-sec::after{content:"";position:absolute;border-radius:50%;pointer-events:none;filter:blur(1px)}
+.order-sec::before{width:min(360px,100%);height:360px;right:0;top:-120px;background:radial-gradient(circle,rgba(255,151,64,.18),transparent 70%)}
+.order-sec::after{width:min(300px,100%);height:300px;left:0;bottom:-150px;background:radial-gradient(circle,rgba(255,198,137,.20),transparent 70%)}
+.order-head{position:relative;max-width:700px;margin-bottom:32px}
+.order-kicker{display:inline-flex;align-items:center;gap:8px;padding:7px 12px;border-radius:99px;background:#fff0df;border:1px solid #f6d5b6;color:#ae560f;font-size:12px;letter-spacing:1.2px;font-weight:900}
+.order-head h2{margin-top:16px}.order-head h2 span{color:var(--ac)}
+.order-head p{max-width:620px;color:var(--mut);line-height:1.75;margin:10px 0 0}
+.order-grid{position:relative;display:grid;grid-template-columns:minmax(0,.92fr) minmax(0,1.08fr);gap:18px;align-items:stretch}
+.order-panel,.order-form{background:rgba(255,255,255,.88);border:1px solid rgba(234,197,162,.78);border-radius:28px;padding:clamp(20px,3vw,30px);box-shadow:var(--shadow)}
+.max-identity{display:flex;align-items:center;gap:14px;margin-bottom:20px}
+.max-mark{width:56px;height:56px;border-radius:17px;object-fit:cover;box-shadow:0 7px 20px rgba(66,69,205,.18);flex:0 0 auto}
+.max-identity strong{display:block;font-size:19px;line-height:1.2}.max-identity small{display:block;color:var(--mut);font-weight:700;margin-top:4px}
+.free-tag{display:inline-flex;align-items:center;gap:8px;padding:9px 14px;border-radius:99px;background:#eaf8ed;color:#237444;font-size:13px;font-weight:900;letter-spacing:.3px;border:1px solid #ccebd3}
+.free-tag::before{content:"✓";display:grid;place-items:center;width:20px;height:20px;border-radius:50%;background:#c9efd2;color:#176336}
+.order-promise{font-size:15px;line-height:1.7;color:var(--mut);margin:18px 0}
+.max-number{display:flex;align-items:center;justify-content:space-between;gap:10px;background:#fff8f1;border:1px dashed #e8c7a6;border-radius:16px;padding:13px 15px;margin:16px 0}
+.max-number span{font-weight:900;letter-spacing:.2px;font-variant-numeric:tabular-nums}
+.mini-btn{border:0;border-radius:11px;background:#ffead6;color:#a94e0b;padding:9px 12px;font-size:13px;font-weight:800;font-family:inherit;cursor:pointer;white-space:nowrap;transition:transform .2s,background .2s}
+.mini-btn:hover{background:#ffdfc0;transform:translateY(-1px)}
+.max-steps{margin:18px 0 0;padding-left:22px;color:var(--mut);font-size:13px;line-height:1.65}
+.max-steps li{padding:3px 0 3px 2px}
+.max-steps b{color:var(--ink)}
+.max-open{display:flex;margin-top:18px;align-items:center;justify-content:center;gap:10px;width:100%;padding:14px 18px;border-radius:15px;background:#20212a;color:white;text-decoration:none;font-weight:900;transition:transform .2s,box-shadow .2s}
+.max-open:hover{transform:translateY(-2px);box-shadow:0 12px 25px rgba(31,32,42,.18)}
+.max-note{display:block;margin-top:12px;color:#987f69;font-size:11px;line-height:1.55}
+.order-form{display:grid;gap:15px}
+.order-form h3{margin:0;font-size:22px;letter-spacing:-.4px}
+.order-form .form-intro{margin:-8px 0 2px;color:var(--mut);font-size:13px;line-height:1.55}
+.field{display:grid;gap:7px;color:var(--ink);font-size:13px;font-weight:850}
+.field input,.field select,.field textarea{width:100%;border:1px solid #e8d2bd;border-radius:13px;background:#fffdfb;color:var(--ink);padding:13px 14px;font-size:15px;line-height:1.5;font-weight:500;font-family:inherit;outline:none;transition:border-color .2s,box-shadow .2s,background .2s}
+.field textarea{min-height:118px;resize:vertical}
+.field input:focus,.field select:focus,.field textarea:focus{border-color:#f08a38;box-shadow:0 0 0 4px rgba(240,138,56,.13);background:#fff}
+.order-submit{width:100%;justify-content:center;padding:16px 20px;font-size:16px;border-radius:15px}
+.form-foot{margin:0;color:#9a826d;font-size:11px;line-height:1.55}
+#orderDraft{width:100%;min-height:92px;border:1px solid #e8d2bd;border-radius:12px;background:#fffaf4;color:var(--ink);padding:10px;font-size:12px;line-height:1.5;font-family:inherit;resize:vertical}
+.original-strip{position:relative;display:flex;align-items:center;justify-content:space-between;gap:18px;margin-top:18px;padding:19px 22px;border-radius:22px;background:#30251d;color:#fff;box-shadow:0 14px 34px rgba(48,37,29,.13)}
+.original-strip strong{display:block;font-size:16px}.original-strip small{display:block;color:#ddc8b3;margin-top:3px}
+.original-strip a{display:inline-flex;align-items:center;gap:8px;color:#fff;background:#ed7d20;text-decoration:none;font-size:13px;font-weight:900;padding:12px 16px;border-radius:13px;white-space:nowrap;transition:transform .2s,background .2s}
+.original-strip a:hover{transform:translateY(-2px);background:#ff9236}
+
+@media(max-width:700px){
+ .topnav{min-height:68px;flex-wrap:wrap;padding-top:12px;padding-bottom:12px;row-gap:12px}
+ .mq{transform:none;margin:0 0 26px}
+ .navlinks{order:3;width:100%;justify-content:space-between;margin:0;gap:10px}
+ .navlinks a{font-size:12px}
+ .nav-download{margin-left:auto;padding:8px 13px!important}
+ .hero{padding-top:24px;padding-bottom:62px;gap:28px}
+ .order-grid{grid-template-columns:1fr}
+ .order-panel,.order-form{border-radius:23px}
+ .original-strip{align-items:flex-start;flex-direction:column}
+ .original-strip a{width:100%;justify-content:center}
+ .sec{padding:58px 0}
+}
+@media(max-width:380px){.max-number{align-items:flex-start;flex-direction:column}.max-number .mini-btn{width:100%}.navlinks a{font-size:11px}}
+@media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}*,*::before,*::after{animation-duration:.01ms!important;animation-iteration-count:1!important;transition-duration:.01ms!important;scroll-behavior:auto!important}.dc{transform:none!important}}
+
 </style></head><body>
 <div id="pg"></div><canvas id="fx"></canvas>
-<header class="w"><nav><div class="lg"><div class="mk"><i style="width:18px"></i><i style="width:26px"></i><i style="width:34px"></i></div>VELORA</div><a class="n" href="#dl2">Скачать</a></nav>
-<section class="hero"><span class="dc" style="left:-2%;top:4%">🍊</span><span class="dc" style="right:2%;top:10%;font-size:32px;animation-delay:-2s">🍊</span><span class="dc" style="left:46%;bottom:8%;font-size:28px;animation-delay:-3s">✨</span>
+<header class="w"><nav class="topnav"><a class="lg brand-link" href="#top" aria-label="VELORA — наверх"><div class="mk"><i style="width:18px"></i><i style="width:26px"></i><i style="width:34px"></i></div>VELORA</a><div class="navlinks"><a href="#features">Об игре</a><a href="#modes">Режимы</a><a href="#order">Своя версия</a></div><a class="n nav-download" href="#dl2">Скачать <span aria-hidden="true">↗</span></a></nav>
+<section class="hero" id="top"><span class="dc" style="left:-2%;top:4%">🍊</span><span class="dc" style="right:2%;top:10%;font-size:32px;animation-delay:-2s">🍊</span><span class="dc" style="left:46%;bottom:8%;font-size:28px;animation-delay:-3s">✨</span>
  <div><span class="rb" id="rb"></span>
  <h1><span class="wd" style="--i:0">Строй</span> <span class="wd" style="--i:1">башню.</span><span class="o"><span class="wd" style="--i:3">Не</span> <span class="wd" style="--i:4">промахнись.</span></span></h1>
  <p class="lead">Аркада в одно касание: лови момент, ставь блоки идеально ровно и расти от солнечного дня до самого космоса. Без рекламы и донатов.</p>
@@ -113,7 +200,7 @@ footer{padding:36px 0 90px;border-top:1.5px solid var(--line);color:var(--mut);f
 </section></header><div class="mq"><div><span>БЕЗ РЕКЛАМЫ ✦ 4 РЕЖИМА ✦ 14 СКИНОВ ✦ МИРОВОЙ РЕЙТИНГ ✦ ОТ ДНЯ ДО КОСМОСА ✦</span><span>БЕЗ РЕКЛАМЫ ✦ 4 РЕЖИМА ✦ 14 СКИНОВ ✦ МИРОВОЙ РЕЙТИНГ ✦ ОТ ДНЯ ДО КОСМОСА ✦</span></div></div>
 <main>
 <section class="sec rv"><div class="w st"><div><b data-n="4">0</b><span>режима</span></div><div><b data-n="14">0</b><span>скинов</span></div><div><b data-n="0">0</b><span>рекламы</span></div><div><b>∞</b><span>этажей</span></div></div></section>
-<section class="sec alt"><div class="w"><h2 class="rv">Просто, но не отпускает</h2><p class="rv">Один палец, одна механика — и сотни попыток побить свой рекорд.</p>
+<section class="sec alt" id="features"><div class="w"><h2 class="rv">Просто, но не отпускает</h2><p class="rv">Один палец, одна механика — и сотни попыток побить свой рекорд.</p>
 <div class="g">
 <div class="cd rv"><div class="ic">🎯</div><h3>Тайминг решает</h3><p>Зона «Идеально» считается в процентах от ширины блока — честно на любом экране.</p></div>
 <div class="cd rv"><div class="ic">🌌</div><h3>От дня до космоса</h3><p>В режиме «Бесконечность» небо плавно меняется: закат, ночь, звёзды и планета.</p></div>
@@ -122,7 +209,7 @@ footer{padding:36px 0 90px;border-top:1.5px solid var(--line);color:var(--mut);f
 <div class="cd rv"><div class="ic">🎶</div><h3>Живой звук</h3><p>Ноты комбо растут по гамме, а заставка играет настоящую маримбу.</p></div>
 <div class="cd rv"><div class="ic">🛡️</div><h3>Честная игра</h3><p>Без рекламы, без лутбоксов, без слежки. Только башня и ты.</p></div>
 </div></div></section>
-<section class="sec"><div class="w mo"><h2 class="rv">Четыре режима</h2><p class="rv">Выбирай настроение: от медитации до испытания на прочность.</p>
+<section class="sec" id="modes"><div class="w mo"><h2 class="rv">Четыре режима</h2><p class="rv">Выбирай настроение: от медитации до испытания на прочность.</p>
 <div class="g">
 <div class="cd rv"><h3>Классика</h3><p>Скорость растёт с каждым этажом. Одна жизнь, чистый скилл.</p></div>
 <div class="cd rv"><h3>Хардкор</h3><p>Быстрее и строже. Зато монет вдвое больше.</p></div>
@@ -138,54 +225,85 @@ footer{padding:36px 0 90px;border-top:1.5px solid var(--line);color:var(--mut);f
 <div class="cd rv"><h3>Откройте и играйте</h3><p>Нажмите на файл, затем «Установить». Готово!</p></div></div>
 <div class="sha rv"><span>SHA-256:</span><code id="sh"></code><button id="cp">Копировать</button></div></div></section>
 <section class="sec"><div class="w"><h2 class="rv">Что нового</h2><p class="rv">История обновлений.</p><div class="log rv" id="log"></div></div></section>
+
+<section class="sec order-sec" id="order">
+ <div class="w">
+  <div class="order-head rv">
+   <span class="order-kicker">VELORA · CUSTOM EDITION</span>
+   <h2>Твоя <span>Апельсиновая башня</span></h2>
+   <p>Закажи отдельную версию игры с собственным оформлением. Мы подготовим её и опубликуем на сайте отдельной страницей. Оригинальная игра при этом никуда не исчезнет.</p>
+  </div>
+  <div class="order-grid">
+   <div class="order-panel rv">
+    <div class="max-identity">
+     <img class="max-mark" src="assets/max-mark.webp" alt="Значок MAX" width="56" height="56">
+     <div><strong>Связь через MAX</strong><small>Заявки и обсуждение версии</small></div>
+    </div>
+    <span class="free-tag">Абсолютно бесплатно</span>
+    <p class="order-promise">Обычно создание занимает <b>от 1 часа до 7 дней</b> — зависит от сложности оформления и дополнительных пожеланий.</p>
+    <div class="max-number"><span id="maxPhoneText">+7 996 (605) 41-47</span><button class="mini-btn" type="button" id="copyPhone">Скопировать номер</button></div>
+    <ol class="max-steps">
+     <li>Открой MAX и перейди во вкладку <b>«Чаты»</b>.</li>
+     <li>Вставь номер в поиск и нажми <b>«Найти по номеру»</b>.</li>
+     <li>Отправь подготовленную заявку — детали уже будут в тексте.</li>
+    </ol>
+    <a class="max-open" href="https://max.ru/" target="_blank" rel="noopener noreferrer">Открыть MAX <span aria-hidden="true">↗</span></a>
+    <small class="max-note">MAX не открывает личный чат по одной только ссылке с номером телефона. Поэтому номер можно скопировать отдельно и найти контакт внутри приложения.</small>
+   </div>
+   <form class="order-form rv" id="orderForm">
+    <h3>Оформить бесплатный заказ</h3>
+    <p class="form-intro">Опиши идею — мы соберём сообщение, которое останется только отправить в MAX.</p>
+    <label class="field">Название твоей версии <span style="font-weight:500;color:var(--mut)">(необязательно)</span>
+     <input id="orderName" type="text" maxlength="36" placeholder="Например, Башня Амина">
+    </label>
+    <label class="field">Срок размещения версии на сайте
+     <select id="orderDuration" required>
+      <option value="7 дней">7 дней</option>
+      <option value="30 дней" selected>30 дней</option>
+      <option value="90 дней">90 дней</option>
+      <option value="180 дней">180 дней</option>
+     </select>
+    </label>
+    <label class="field">Что изменить в игре? 
+     <textarea id="orderDetails" required maxlength="700" placeholder="Например: добавить моё имя на заставку, сделать блоки синими, заменить фон на ночной город…"></textarea>
+    </label>
+    <button class="btn order-submit" type="submit">Подготовить заявку в MAX <span aria-hidden="true">↗</span></button>
+    <p class="form-foot">Нажатие подготовит текст заявки и откроет MAX. Сообщение не отправляется автоматически — перед отправкой ты сможешь его проверить.</p>
+    <textarea id="orderDraft" hidden readonly aria-label="Подготовленный текст заявки"></textarea>
+   </form>
+  </div>
+  <div class="original-strip rv">
+   <div><strong>Оригинальная версия остаётся доступна</strong><small>Без изменений — её можно скачать независимо от персональных сборок.</small></div>
+   <a href="game.apk" download>Скачать оригинал <span aria-hidden="true">↓</span></a>
+  </div>
+ </div>
+</section>
+
 <section class="sec alt"><div class="w"><h2 class="rv">Вопросы</h2><p class="rv"></p>
 <details class="rv"><summary>Это безопасно?</summary><p>Сверьте контрольную сумму SHA-256 файла с той, что указана выше. Если совпала — файл тот же, что выложили мы.</p></details>
 <details class="rv"><summary>Есть ли реклама и платные функции?</summary><p>Нет. Монеты зарабатываются игрой, все скины открываются без оплаты.</p></details>
 <details class="rv"><summary>Какие данные собираются?</summary><p>Только если вы включили мировой рейтинг: ник и рекорд. Их можно удалить кнопкой «удалить мои данные» в меню игры.</p></details>
-<details class="rv"><summary>Будут ли обновления?</summary><p>Да — в том числе праздничные: оформление игры и этого сайта меняется к Новому году, 8 Марта, Хэллоуину и не только.</p></details>
+<details class="rv"><summary>Будут ли обновления?</summary><p>Да — будут появляться новые возможности, скины и дополнительные оформления игры.</p></details>
 </div></section>
 <section class="cta rv"><h2>Готов построить башню?</h2><p style="color:var(--mut);margin:0 0 26px">Бесплатно. Без регистрации.</p><a class="btn" id="b2" href="game.apk" download>⬇ Скачать APK</a></section>
 </main>
-<footer><div class="w">© VELORA STUDIO · Апельсиновая башня<br><small id="ft"></small></div></footer>
-<div id="dock"><div id="dl"></div><button id="db" aria-label="Тема оформления">🎨</button></div><div id="ts"></div>
+<footer><div class="w">© VELORA STUDIO · Апельсиновая башня<br><small id="ft"></small><br><small>Оригинальная версия и персональные издания</small></div></footer>
+<div id="ts" role="status" aria-live="polite"></div>
 <script>
 const $=id=>document.getElementById(id);
 /* ===== НАСТРОЙКИ. Всё это можно менять в config.json без правки страницы ===== */
-const CFG={version:'1.0.1',size:'6,9 МБ',apk:'game.apk',date:'2026-12-07',theme:'auto',
+const CFG={version:'1.0.1',size:'6,9 МБ',apk:'game.apk',date:'2026-12-07',
  sha:'1b8f19fcc8f7db4269ab71988d511272fe87be54d31c89716ba6b19bb6cc53ed',
- log:[{v:'1.0.1',d:'2026-12-07',t:['Заставка VELORA с живой музыкой','Режим «Бесконечность» и 14 скинов','Мировой рейтинг, пауза, ветер с 25 этажа']}],themes:[]};
-/* Праздничные темы: from/to в формате ММ-ДД, v — цвета, fx — эффект (snow, petals, embers, dust) */
-const T=[
-{id:'classic',name:'🍊 Классика',v:{},fx:'dust',tag:'Версия {v} · Android'},
-{id:'newyear',name:'🎄 Новый год',from:'12-15',to:'01-10',fx:'snow',tag:'🎄 С Новым годом! Праздничное оформление',v:{bg2:'#EAF6EE',ink:'#17352A',mut:'#5F8A72',ac:'#D63B2F',ac2:'#9E2219',soft:'#FBDDD8',line:'#CDE6D6',ph:'#17352A'}},
-{id:'mar8',name:'🌷 8 Марта',from:'03-01',to:'03-09',fx:'petals',tag:'🌷 С 8 Марта! Весеннее оформление',v:{bg2:'#FFF0F6',ink:'#4A1D35',mut:'#A56B88',ac:'#E0559A',ac2:'#B03577',soft:'#FFD9EA',line:'#F8CFE2',ph:'#4A1D35'}},
-{id:'summer',name:'☀️ Лето',from:'06-01',to:'08-31',fx:'dust',tag:'☀️ Летнее настроение — играйте на солнце',v:{bg2:'#FFF8DC',ink:'#2B3A38',mut:'#6F8F8B',ac:'#F29A0B',ac2:'#B5700A',soft:'#FFEDB8',line:'#F8DD93',ph:'#2B3A38'}},
-{id:'halloween',name:'🎃 Хэллоуин',from:'10-24',to:'11-01',fx:'embers',tag:'🎃 Хэллоуин: башня в ночи',v:{bg:'#17101F',bg2:'#21152F',ink:'#F6E9D8',mut:'#A894B8',ac:'#F57C00',ac2:'#B85A00',soft:'#33224A',line:'#3B2A55',card:'#1F1429',ph:'#0A0610'}}];
-/* ===== движок тем ===== */
-let TH=T,cur=T[0],FX='dust';
-const md=d=>('0'+(d.getMonth()+1)).slice(-2)+'-'+('0'+d.getDate()).slice(-2);
-function pick(){let q='';try{q=new URLSearchParams(location.search).get('theme')||''}catch(e){}q=q||CFG.theme||'auto';
- if(q!=='auto')return TH.find(t=>t.id===q)||TH[0];const m=md(new Date());
- return TH.find(t=>t.from&&(t.from<=t.to?m>=t.from&&m<=t.to:m>=t.from||m<=t.to))||TH[0]}
-const BASE=Object.assign({},...[T[0]].map(()=>({bg:'#fff',bg2:'#FFF4E8',ink:'#3A2410',mut:'#8F7358',ac:'#F57C00',ac2:'#C25F00',soft:'#FFE9D2',line:'#FFD9B3',card:'#fff',ph:'#3A2410'})));
-function apply(t){cur=t;const s=document.documentElement.style,v=Object.assign({},BASE,t.v);for(const k in v)s.setProperty('--'+k,v[k]);
- document.documentElement.style.colorScheme=v.bg==='#17101F'?'dark':'light';FX=t.fx||'dust';mkp();
- $('rb').textContent=(t.tag||'').replace('{v}',CFG.version);
- document.querySelectorAll('#dl button').forEach(b=>b.classList.toggle('on',b.dataset.id===t.id));hue()}
+ log:[{v:'1.0.1',d:'2026-12-07',t:['Заставка VELORA с живой музыкой','Режим «Бесконечность» и 14 скинов','Мировой рейтинг, пауза, ветер с 25 этажа']}]};
+ const FX='dust';
 /* ===== частицы ===== */
-const fc=$('fx'),f=fc.getContext('2d');let P=[];const RM=matchMedia('(prefers-reduced-motion:reduce)').matches;
-function rsz(){fc.width=innerWidth;fc.height=innerHeight}rsz();addEventListener('resize',rsz);
-function mkp(){P=Array.from({length:FX==='snow'?70:34},()=>({x:Math.random()*fc.width,y:Math.random()*fc.height,r:2+Math.random()*3.5,v:.3+Math.random()*.9,p:Math.random()*6}))}
-function fxl(t){f.clearRect(0,0,fc.width,fc.height);if(!RM)P.forEach(p=>{const k=FX;
- if(k==='snow'){p.y+=p.v;p.x+=Math.sin(t/900+p.p)*.5;f.fillStyle='rgba(150,195,220,.75)';f.beginPath();f.arc(p.x,p.y,p.r,0,7);f.fill()}
- else if(k==='petals'){p.y+=p.v*.8;p.x+=Math.sin(t/700+p.p)*.9;f.fillStyle='rgba(240,125,175,.55)';f.beginPath();f.ellipse(p.x,p.y,p.r*1.8,p.r,t/600+p.p,0,7);f.fill()}
- else if(k==='embers'){p.y-=p.v*.7;p.x+=Math.sin(t/800+p.p)*.4;f.fillStyle='rgba(245,124,0,.6)';f.beginPath();f.arc(p.x,p.y,p.r*.8,0,7);f.fill()}
- else{p.y-=p.v*.35;p.x+=Math.sin(t/1000+p.p)*.3;f.fillStyle='rgba(245,160,60,.28)';f.beginPath();f.arc(p.x,p.y,p.r,0,7);f.fill()}
- if(p.y>fc.height+12)p.y=-12;if(p.y<-12)p.y=fc.height+12;if(p.x>fc.width+12)p.x=-12;if(p.x<-12)p.x=fc.width+12});requestAnimationFrame(fxl)}
+const fc=$('fx'),f=fc.getContext('2d');let P=[],FXW=innerWidth,FXH=innerHeight,FXD=1;const RM=matchMedia('(prefers-reduced-motion:reduce)').matches;
+function rsz(){FXW=innerWidth;FXH=innerHeight;FXD=Math.min(devicePixelRatio||1,2);fc.width=Math.round(FXW*FXD);fc.height=Math.round(FXH*FXD);fc.style.width=FXW+'px';fc.style.height=FXH+'px';f.setTransform(FXD,0,0,FXD,0,0);mkp()}rsz();addEventListener('resize',rsz,{passive:true});
+function mkp(){P=Array.from({length:RM?0:26},()=>({x:Math.random()*FXW,y:Math.random()*FXH,r:1+Math.random()*2.6,v:.18+Math.random()*.48,p:Math.random()*6}))}
+function fxl(t){f.clearRect(0,0,FXW,FXH);P.forEach(p=>{p.y-=p.v*.35;p.x+=Math.sin(t/1200+p.p)*.18;f.fillStyle='rgba(245,160,60,.25)';f.beginPath();f.arc(p.x,p.y,p.r,0,7);f.fill();if(p.y<-12)p.y=FXH+12;if(p.x>FXW+12)p.x=-12;if(p.x<-12)p.x=FXW+12});if(!RM&&!document.hidden)requestAnimationFrame(fxl)}
 /* ===== башня и телефон ===== */
 const SKP=[['Апельсин',22,8,82,56,9],['Мандарин',30,6,86,58,8],['Персик',14,6,80,72,6],['Закат',24,16,84,60,8],['Лагуна',205,8,60,58,7],['Мята',150,10,42,58,7],['Сирень',272,10,38,68,7],['Радуга',180,175,68,62,6]];
 let SKI=0;const colS=(i,k=SKI)=>{const s=SKP[k];return `hsl(${s[1]+s[2]*Math.sin(i*.2)} ${s[3]}% ${s[4]+s[5]*Math.sin(i*.45)}%)`};
-function hue(){}
 const ATM=[[[255,248,240],[255,255,255]],[[255,217,179],[255,241,227]],[[107,74,122],[242,166,110]],[[43,36,71],[90,63,107]],[[21,18,43],[43,36,71]],[[11,10,26],[26,21,51]]],SN=['День','Вечереет','Закат','Ночь','Космос'];
 const tc=$('tw'),x=tc.getContext('2d'),W=360,H=624,BH=34,base=H*.78,GL=[10,25,50],ORD=['sp','mn','gm','ov'],SCN={sp:3800,mn:5200,gm:0,ov:3800};
 let B,cu,fp,fxp,rg,cam,fade,cb,sc='sp',tm;
@@ -194,7 +312,14 @@ function nx(){const l=B[B.length-1];cu={x:0,w:l.w,d:1,yo:-100,tol:Math.random()<
 function hudu(){const s=B.length-1,g=GL.find(v=>v>s)||s+50,p=GL.filter(v=>v<=s).pop()||0,e=$('gs');e.textContent=s;e.classList.remove('pop2');void e.offsetWidth;e.classList.add('pop2');$('gbar').style.width=(s-p)/(g-p)*100+'%';$('gt2').textContent='Цель: '+g+' этажей'}
 function popup(s){const p=$('pp');p.textContent=s;p.classList.remove('s');void p.offsetWidth;p.classList.add('s')}
 function conf(px,py){for(let i=0;i<16;i++){const a=Math.random()*6.28,s=1.5+Math.random()*4;fxp.push({x:px,y:py,vx:Math.cos(a)*s,vy:Math.abs(Math.sin(a))*s+1,l:1,c:colS(B.length+i*3),s:3+Math.random()*4})}}
-function blk(px,py,w,f){const h=BH-1,d=7,e=4;x.fillStyle=f;x.beginPath();x.moveTo(px+w,py);x.lineTo(px+w+d,py-e);x.lineTo(px+w+d,py+h-e);x.lineTo(px+w,py+h);x.fill();x.fillStyle='rgba(90,35,0,.3)';x.fill();x.fillStyle=f;x.beginPath();x.moveTo(px,py);x.lineTo(px+d,py-e);x.lineTo(px+w+d,py-e);x.lineTo(px+w,py);x.fill();x.fillStyle='rgba(255,255,255,.4)';x.fill();x.fillStyle=f;x.beginPath();x.roundRect?x.roundRect(px,py,w,h,5):x.rect(px,py,w,h);x.fill();x.fillStyle='rgba(255,255,255,.22)';x.fillRect(px+4,py+3,Math.max(0,w-8),3)}
+function blk(px,py,w,f){const h=BH-1,d=7,e=4;
+ x.save();x.shadowColor='rgba(74,38,14,.18)';x.shadowBlur=5;x.shadowOffsetY=3;
+ const side=x.createLinearGradient(px+w,py,px+w+d,py+h);side.addColorStop(0,'rgba(91,43,9,.14)');side.addColorStop(1,'rgba(63,28,5,.42)');
+ x.fillStyle=side;x.beginPath();x.moveTo(px+w,py);x.lineTo(px+w+d,py-e);x.lineTo(px+w+d,py+h-e);x.lineTo(px+w,py+h);x.closePath();x.fill();
+ const face=x.createLinearGradient(px,py,px,py+h);face.addColorStop(0,'rgba(255,255,255,.22)');face.addColorStop(.42,f);face.addColorStop(1,'rgba(75,34,8,.16)');
+ x.fillStyle=face;x.beginPath();x.roundRect?x.roundRect(px,py,w,h,5):x.rect(px,py,w,h);x.fill();x.shadowColor='transparent';x.shadowBlur=0;x.shadowOffsetY=0;
+ const top=x.createLinearGradient(px,py-e,px,py+3);top.addColorStop(0,'rgba(255,255,255,.88)');top.addColorStop(1,'rgba(255,255,255,.12)');x.fillStyle=top;x.beginPath();x.moveTo(px,py);x.lineTo(px+d,py-e);x.lineTo(px+w+d,py-e);x.lineTo(px+w,py);x.closePath();x.fill();
+ x.fillStyle='rgba(255,255,255,.38)';x.fillRect(px+5,py+4,Math.max(0,w-14),2);x.fillStyle='rgba(92,43,9,.12)';x.fillRect(px+5,py+h-4,Math.max(0,w-10),1);x.restore()}
 function tw(){
  const n=B.length,l=B[n-1],live=sc==='gm'||sc==='mn';
  if(live&&!fade){cu.yo+=(0-cu.yo)*.2;cu.x+=cu.d*(3+n*.12);if(cu.x<=0){cu.x=0;cu.d=1}if(cu.x>=W-cu.w){cu.x=W-cu.w;cu.d=-1}
@@ -205,17 +330,20 @@ function tw(){
    if(B.length>(sc==='gm'?17:12)){if(sc==='gm')fade=.01;else rset()}else nx()}}
  if(fade){fade+=.02;if(fade>=1){fade=0;go('ov')}}
  cam+=(Math.max(0,(B.length-6)*BH)-cam)*.1;
- const t=performance.now()/1000,gr=x.createLinearGradient(0,0,0,H);gr.addColorStop(0,'#FFFBF6');gr.addColorStop(1,'#fff');x.fillStyle=gr;x.fillRect(0,0,W,H);
- x.fillStyle='#FFE3C4';x.beginPath();x.arc(W*.8,H*.17,52,0,7);x.fill();x.fillStyle='#FFD3A3';x.beginPath();x.arc(W*.8,H*.17,36,0,7);x.fill();
- x.fillStyle='rgba(255,238,220,.9)';for(let i=0;i<4;i++){const cx=(i*150+t*14*(.6+i%3*.4))%(W+240)-120,cy=(H*.1+i*H*.15+cam*.1*(1+i%2))%(H*.8);x.beginPath();x.arc(cx,cy,22,0,7);x.arc(cx+26,cy+5,28,0,7);x.arc(cx+54,cy+1,20,0,7);x.fill()}
- [['#FFE9D2',.6,60,.014],['#FFDDB8',.35,44,.022]].forEach(([c,k,a,f],j)=>{x.fillStyle=c;x.beginPath();x.moveTo(0,H);for(let px=0;px<=W;px+=18)x.lineTo(px,base+cam*k+18-j*12-a*.5*(1+Math.sin(px*f+j*2)));x.lineTo(W,H);x.fill()});
- x.fillStyle='#FFE0BF';x.fillRect(0,base+cam,W,H);x.fillStyle='#FFD0A0';x.fillRect(0,base+cam,W,4);
+ const t=performance.now()/1000,night=Math.max(0,Math.min(1,(cam-250)/420)),mix=(a,b,k)=>a.map((v,i)=>Math.round(v+(b[i]-v)*k)),rgb=a=>`rgb(${a[0]},${a[1]},${a[2]})`;
+ const skyTop=mix([255,246,231],[22,27,64],night),skyBottom=mix([255,255,255],[83,53,102],night),gr=x.createLinearGradient(0,0,0,H);gr.addColorStop(0,rgb(skyTop));gr.addColorStop(1,rgb(skyBottom));x.fillStyle=gr;x.fillRect(0,0,W,H);
+ const glow=x.createRadialGradient(W*.78,H*.19,5,W*.78,H*.19,105);glow.addColorStop(0,`rgba(255,205,127,${.72*(1-night)})`);glow.addColorStop(1,'rgba(255,205,127,0)');x.fillStyle=glow;x.fillRect(0,0,W,H);
+ x.globalAlpha=1-night*.92;x.fillStyle='#FFE4B9';x.beginPath();x.arc(W*.78,H*.19,38,0,7);x.fill();x.fillStyle='rgba(255,255,255,.55)';x.beginPath();x.arc(W*.78-10,H*.19-12,9,0,7);x.fill();x.globalAlpha=1;
+ const starA=Math.max(0,Math.min(1,(night-.22)*1.5));if(starA>0){for(let k=0;k<34;k++){const sx=(k*97.3%360),sy=(k*53.7%290);x.globalAlpha=starA*(.35+.45*(.5+.5*Math.sin(t*1.3+k)));x.fillStyle='#fff4d8';x.beginPath();x.arc(sx,sy, k%7===0?1.7:1,0,7);x.fill()}x.globalAlpha=1}
+ for(let i=0;i<4;i++){const cx=(i*150+t*11*(.6+i%3*.4))%(W+240)-120,cy=(H*.11+i*H*.13+cam*.08*(1+i%2))%(H*.74);x.fillStyle=`rgba(255,245,230,${.78*(1-night*.75)})`;x.beginPath();x.ellipse(cx+22,cy+8,27,10,0,0,7);x.ellipse(cx+43,cy,22,14,0,0,7);x.ellipse(cx+65,cy+9,26,10,0,0,7);x.fill()}
+ const layers=[['#F7D9B6',.62,64,.014],['#F2C99F',.38,46,.022],['#E6B98D',.22,29,.031]];layers.forEach(([c,k,a,fr],j)=>{x.fillStyle=c;x.globalAlpha=(1-night*.72)*(1-j*.12);x.beginPath();x.moveTo(0,H);for(let px=0;px<=W;px+=12)x.lineTo(px,base+cam*k+18-j*13-a*.5*(1+Math.sin(px*fr+j*2+t*.08)));x.lineTo(W,H);x.closePath();x.fill()});x.globalAlpha=1;
+ const ground=x.createLinearGradient(0,base+cam,0,H);ground.addColorStop(0,'#f8d5ae');ground.addColorStop(.18,'#f2c08f');ground.addColorStop(1,'#e7aa72');x.fillStyle=ground;x.fillRect(0,base+cam,W,H);x.fillStyle='rgba(255,255,255,.42)';x.fillRect(0,base+cam,W,3);
  B.forEach((b,i)=>blk(b.x,base-i*BH+cam-BH,b.w,colS(i)));
  if(live&&!fade)blk(cu.x,base-n*BH+cam-BH+cu.yo,cu.w,colS(n));
  fp.forEach(p=>{p.v+=.6;p.y-=p.v;p.x+=p.vx;blk(p.x,base-p.y+cam-BH,p.w,colS(p.i))});fp=fp.filter(p=>base-p.y+cam<H+120);
  rg.forEach(r=>{const k=1-r.l;x.globalAlpha=r.l;x.strokeStyle='#F57C00';x.lineWidth=3;x.beginPath();x.roundRect?x.roundRect(r.x-k*18,base-r.y+cam-BH-k*10,r.w+k*36,BH+k*10,8):x.rect(r.x,base-r.y+cam-BH,r.w,BH);x.stroke();r.l-=.04});rg=rg.filter(r=>r.l>0);x.globalAlpha=1;
  fxp.forEach(p=>{p.vy-=.3;p.y+=p.vy;p.x+=p.vx;p.l-=.025;x.globalAlpha=Math.max(0,p.l);x.fillStyle=p.c;x.fillRect(p.x,base-p.y+cam,p.s,p.s)});fxp=fxp.filter(p=>p.l>0);x.globalAlpha=1;
- requestAnimationFrame(tw)}
+ if(!RM&&!document.hidden)requestAnimationFrame(tw)}
 function go(n){sc=n;clearTimeout(tm);ORD.forEach(k=>$(k).classList.toggle('on',k===n));document.querySelectorAll('#tabs button').forEach(b=>b.classList.toggle('on',b.dataset.s===n));
  if(n==='gm'){rset();hudu()}if(n==='mn')rset();
  if(n==='ov'){const T0=performance.now(),s=B.length-1;$('rcm').innerHTML='+'+s*3+' 🍊 · Рекорд: '+s+'<br>Место в рейтинге: 2';(function f(){const k=Math.min(1,(performance.now()-T0)/700);$('rs2').textContent=Math.round(s*k);k<1&&requestAnimationFrame(f)})()}
@@ -242,23 +370,40 @@ function initPhone(){
  const ph=$('ph'),hr=document.querySelector('.hero'),dc=document.querySelectorAll('.dc');
  hr.onpointermove=e=>{const r=hr.getBoundingClientRect(),dx=(e.clientX-r.left)/r.width-.5,dy=(e.clientY-r.top)/r.height-.5;ph.style.transform=`perspective(900px) rotateY(${dx*14}deg) rotateX(${-dy*10}deg)`;dc.forEach((d,i)=>d.style.translate=`${dx*(24+i*12)}px ${dy*(16+i*8)}px`)};
  hr.onpointerleave=()=>{ph.style.transform=''};
- addEventListener('scroll',()=>{const s=scrollY,m=document.documentElement.scrollHeight-innerHeight;$('pg').style.width=(s/m*100)+'%';dc.forEach((d,i)=>d.style.marginTop=(-s*(.08+i*.05))+'px')},{passive:true});
+ addEventListener('scroll',()=>{const s=scrollY,m=Math.max(1,document.documentElement.scrollHeight-innerHeight);$('pg').style.width=(s/m*100)+'%';dc.forEach((d,i)=>d.style.marginTop=(-s*(.08+i*.05))+'px')},{passive:true});
  document.querySelectorAll('[data-n]').forEach(el=>{const o=new IntersectionObserver(es=>{if(es[0].isIntersecting){o.disconnect();const n=+el.dataset.n,T0=performance.now();(function f(){const k=Math.min(1,(performance.now()-T0)/1200);el.textContent=Math.round(n*(1-Math.pow(1-k,3)));k<1&&requestAnimationFrame(f)})()}});o.observe(el)})}
 /* ===== интерфейс ===== */
 function toast(s){const t=$('ts');t.textContent=s;t.classList.add('s');clearTimeout(t._h);t._h=setTimeout(()=>t.classList.remove('s'),3200)}
-async function dl(e){e.preventDefault();try{const r=await fetch(CFG.apk,{method:'HEAD'});if(!r.ok)throw 0;location.href=CFG.apk}catch(_){toast('Файл APK ещё не загружен на хостинг. Положите его рядом с index.html.')}}
 function boot(){
- const ex=CFG.themes||[];TH=T.map(t=>Object.assign({},t,ex.find(e=>e.id===t.id)||{})).concat(ex.filter(e=>!T.find(t=>t.id===e.id)));
- $('dl').innerHTML=TH.map(t=>`<button data-id="${t.id}">${t.name}</button>`).join('');
- $('dl').onclick=e=>{const id=e.target.dataset.id;if(!id)return;apply(TH.find(t=>t.id===id));try{history.replaceState(null,'','?theme='+id)}catch(_){}};
- $('db').onclick=()=>$('dl').classList.toggle('o');
+ $('rb').textContent='Версия '+CFG.version+' · Android';
  $('c1').textContent='v'+CFG.version;$('c2').textContent=CFG.size;$('sh').textContent=CFG.sha;
  $('ft').textContent='Обновлено: '+CFG.date;
- $('log').innerHTML=(CFG.log||[]).map(l=>`<h3>v${l.v}</h3><small>${l.d}</small><ul>${l.t.map(s=>`<li>${s}</li>`).join('')}</ul>`).join('');
- $('b1').href=$('b2').href=CFG.apk;$('b1').onclick=$('b2').onclick=dl;
- $('cp').onclick=()=>{try{navigator.clipboard.writeText(CFG.sha);toast('Контрольная сумма скопирована')}catch(_){toast('Выделите и скопируйте вручную')}};
- apply(pick());initPhone();requestAnimationFrame(fxl);
+ $('log').innerHTML=(CFG.log||[]).map(l=>`<h3>v${l.v}</h3><small>${l.d}</small><ul>${l.t.map(t=>`<li>${t}</li>`).join('')}</ul>`).join('');
+ $('b1').href=$('b2').href=CFG.apk;
+ $('cp').onclick=async()=>{try{await navigator.clipboard.writeText(CFG.sha);toast('Контрольная сумма скопирована')}catch(_){toast('Выделите контрольную сумму вручную')} };
+ document.documentElement.style.colorScheme='light';
+ initPhone();requestAnimationFrame(fxl);
  const io='IntersectionObserver'in window?new IntersectionObserver(es=>es.forEach(e=>{if(e.isIntersecting){e.target.classList.add('in');io.unobserve(e.target)}}),{threshold:.12}):null;
- document.querySelectorAll('.rv').forEach((el,i)=>{el.style.transitionDelay=(i%4)*.07+'s';io?io.observe(el):el.classList.add('in')})}
+ document.querySelectorAll('.rv').forEach((el,i)=>{el.style.transitionDelay=(i%4)*.07+'s';io?io.observe(el):el.classList.add('in')});
+ const phone='+7 996 (605) 41-47';
+ const copyText=async(text)=>{try{if(navigator.clipboard&&window.isSecureContext){await navigator.clipboard.writeText(text);return true}}catch(_){}return false};
+ $('copyPhone').onclick=async()=>{const ok=await copyText(phone);if(ok)toast('Номер MAX скопирован');else toast('Номер для поиска в MAX: '+phone)};
+ $('orderForm').addEventListener('submit',async e=>{
+  e.preventDefault();
+  const title=$('orderName').value.trim()||'Не указано';
+  const duration=$('orderDuration').value;
+  const details=$('orderDetails').value.trim();
+  if(!details){$('orderDetails').focus();toast('Опиши, что изменить в игре');return}
+  const message='Здравствуйте! Хочу заказать бесплатную кастомную версию игры «Апельсиновая башня».\nНазвание версии: '+title+'\nСрок размещения на сайте: '+duration+'\nПожелания: '+details+'\nПонимаю, что подготовка занимает примерно от 1 часа до 7 дней.';
+  const draft=$('orderDraft');draft.hidden=false;draft.value=message;
+  const copyPromise=copyText(message);
+  const popup=window.open('https://max.ru/','_blank');
+  if(popup)popup.opener=null;
+  const ok=await copyPromise;
+  if(ok)toast('Заявка скопирована. Вставь её в MAX и отправь.');
+  else{draft.focus();draft.select();toast('Текст готов. Скопируй его и вставь в MAX.');}
+  if(!popup)toast('Разреши всплывающее окно или открой MAX вручную. Номер для поиска: '+phone);
+ });
+}
 fetch('config.json',{cache:'no-store'}).then(r=>r.ok?r.json():{}).catch(()=>({})).then(j=>{Object.assign(CFG,j);boot()});
 </script></body></html>
